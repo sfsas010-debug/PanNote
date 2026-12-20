@@ -1,0 +1,22 @@
+{
+  "name": "PanNote",
+  "short_name": "PanNote",
+  "description": "핸드팬 연습 웹 앱 (숫자 악보, 곡 연습, 따라 치기)",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#2a201a",
+  "theme_color": "#2a201a",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
